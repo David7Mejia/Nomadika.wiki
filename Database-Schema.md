@@ -1,5 +1,6 @@
 # Database Scheme
 
+![nomadika schema](https://github.com/David7Mejia/Nomadika/blob/master/Nomadika.png)
 
 ### `user`
 |  column name   | data type | details                   |
